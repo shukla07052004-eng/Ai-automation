@@ -1,0 +1,21 @@
+{
+  "name": "ai-for-all-automation",
+  "version": "1.0.0",
+  "description": "Browser automation for ai-for-all.in training progression using Playwright",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "batch": "node src/index.js --batch",
+    "prepare-login": "node src/index.js --prepare-login",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.45.0",
+    "csv-parse": "^5.5.0",
+    "dotenv": "^16.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
